@@ -144,7 +144,12 @@ A. The configuration file for the IdentityIQ database
 ```
 >>> jar -cvf identityiq.war *
 ```
-1. Copy `identityiq.war` to place in tomcat webapps
+2. Copy `identityiq.war` to place in tomcat webapps
 ```
 >>> cp indentityiq.war /usr/local/opt/tomcat/libexec/webapps
 ```
+3. Start Tomcat Server
+```
+>>> ./catalina start
+```
+4. Goto http://localhost:8080
