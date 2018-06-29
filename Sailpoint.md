@@ -8,6 +8,19 @@
 ```
 >>>  ../sailpoint/identityiq/
 ```
+3. Extract `identityiq.war` 
+```
+>>> jar -xvf identityiq.war
+```
+4. Give Read/Write/Execute permission to folder `identityiq`
+```
+>>> chmod -R 777 identityiq
+```
+4. Make the IdentityIQ CLI
+```
+>>> cd ../sailpoint/identityiq/WEB-INF/bin
+>>> chmod +x iiq
+```
 
 
 
