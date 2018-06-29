@@ -131,7 +131,8 @@ A. The configuration file for the IdentityIQ database
 >>> ./iiq console -j
 ```
 2. Import `init.xml` file using JLine
+```
 > import init.xml
-
+```
 
 ## 5. Deploy and Access IdentityIQ HomePage
