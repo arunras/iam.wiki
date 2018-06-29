@@ -134,5 +134,9 @@ A. The configuration file for the IdentityIQ database
 ```
 > import init.xml
 ```
+3. Quit JLine
+```
+> quit
+```
 
 ## 5. Deploy and Access IdentityIQ HomePage
