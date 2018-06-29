@@ -17,11 +17,11 @@
 ```
 >>> jar -xvf identityiq.war
 ```
-4. Give Read/Write/Execute permission to folder `identityiq`
+5. Give Read/Write/Execute permission to folder `identityiq`
 ```
 >>> chmod -R 777 identityiq
 ```
-4. Make the IdentityIQ CLI
+6. Make the IdentityIQ CLI
 ```
 >>> cd ../sailpoint/identityiq/WEB-INF/bin
 >>> chmod +x iiq
