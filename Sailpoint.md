@@ -1,1 +1,1 @@
-# Setup Sailpoint
+# Install Sailpoint
