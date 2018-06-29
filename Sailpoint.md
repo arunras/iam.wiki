@@ -78,6 +78,11 @@ index="spt_app_appId_ci" access="sailpoint.persistence.ExtendedPropertyAccessor"
 
 ```
 
+**Generate database schema**
+```
+>>> cd WEB-INF/bin/
+>>> ./iiq schema
+```
 
 ## 3. Configure the Database
 ## 4. Import Initialization file in IdentityIQ
