@@ -119,6 +119,12 @@ mysql> describe spt_identity;
 mysql> quite;
 ```
 
+9. The Configuration of IdentityIQ that uses to connect to the database
+A. The configuration file for the IdentityIQ database
+```
+>>> identityiq/WEB-INF/classes/iiq.properties
+```
+
 
 ## 4. Import Initialization file in IdentityIQ
 ## 5. Deploy and Access IdentityIQ HomePage
