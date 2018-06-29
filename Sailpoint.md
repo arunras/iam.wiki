@@ -2,11 +2,11 @@
 ## 1. Start Environment
 1. Locate **identityiq.war** file in installation directory
 ```
-$ ../sailpoint/identityiq.war
+>>> ../sailpoint/identityiq.war
 ```
 2. Make Directory `identityiq` inside sailpoint folder
 ```
-$ ../sailpoint/identityiq/
+>>>  ../sailpoint/identityiq/
 ```
 
 
