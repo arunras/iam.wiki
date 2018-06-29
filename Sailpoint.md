@@ -140,3 +140,11 @@ A. The configuration file for the IdentityIQ database
 ```
 
 ## 5. Deploy and Access IdentityIQ HomePage
+1. Build `identityiq.war`
+```
+>>> jar -cvf identityiq.war *
+```
+1. Copy `identityiq.war` to place in tomcat webapps
+```
+>>> cp indentityiq.war /usr/local/opt/tomcat/libexec/webapps
+```
