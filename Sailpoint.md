@@ -157,3 +157,8 @@ A. The configuration file for the IdentityIQ database
 ```
 >> /identityiq start
 ```
+6. Goto http://localhost:8080/identityiq/
+```
+User: spadmin
+Pass: admin
+```
