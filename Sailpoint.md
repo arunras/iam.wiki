@@ -153,3 +153,7 @@ A. The configuration file for the IdentityIQ database
 >>> ./catalina start
 ```
 4. Goto http://localhost:8080
+5. Manage App
+```
+>> /identityiq start
+```
