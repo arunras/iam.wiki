@@ -85,5 +85,26 @@ index="spt_app_appId_ci" access="sailpoint.persistence.ExtendedPropertyAccessor"
 ```
 
 ## 3. Configure the Database
+1. Open MySql path
+``
+>>> cd /usr/local/opt/mysql/bin
+``
+2. Start MySql Server
+``
+>>> mysql.server start
+``
+3. Login to MySQL Client
+``
+>>> mysql -u root -p
+Enter password: root
+``
+4. Show databases
+``
+> show databases;
+``
+
+
+
+
 ## 4. Import Initialization file in IdentityIQ
 ## 5. Deploy and Access IdentityIQ HomePage
