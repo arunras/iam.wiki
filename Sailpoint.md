@@ -1,14 +1,19 @@
 # Install Sailpoint
 ## 1. Start Environment
-1. Place **identityiq.war** file in installation directory `sailpoint`
+1. Create installation directory
 ```
->>> cp ../identityiq.war .
+>>> mkdir sailpoint
 ```
-2. Make Directory `identityiq` inside `sailpoint` folder
+2. Create Directory `identityiq` inside `sailpoint` folder
 ```
 >>>  mkdir identityiq
 ```
-3. Extract `identityiq.war` 
+3. Place **identityiq.war** file in `identityiq` folder
+```
+>>> cp ../identityiq.war identityiq/
+```
+
+4. Extract `identityiq.war` 
 ```
 >>> jar -xvf identityiq.war
 ```
