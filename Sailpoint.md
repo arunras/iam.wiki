@@ -108,7 +108,7 @@ mysql> source ../identityiq/WEB-INF/database/create_identityiq_tables.mysql;
 ```
 6. Use IdentityIQ Database
 ```
-mysql> use identityiq
+mysql> use identityiq;
 ```
 7. Check the description of tables;
 ```
