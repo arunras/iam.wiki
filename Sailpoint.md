@@ -28,9 +28,9 @@
 ```
 
 ## 2. Configure Extended Searchable Attributes
-1. Configure the Hibernate XML file to add indexed extended attributes
+**Configure the Hibernate XML file to add indexed extended attributes**
 
-**Edit file**
+**1. Edit file IdentityExtended.hbm.xml**
 ```
 >>> vi WEB-INF/classes/sailpoint/object/IdentityExtended.hbm.xml
 ```
@@ -57,6 +57,26 @@
 >
 ```
 
+**2. Edit file ApplicationExtended.hbm.xml**
+```
+>>> vi WEB-INF/classes/sailpoint/object/ApplicationExtended.hbm.xml
+```
+
+**Copy**
+```XML
+<property name="appId" type="string" length="450"
+index="spt_app_appId_ci" access="sailpoint.persistence.ExtendedPropertyAccessor"/>
+```
+**Add to below**
+```XML
+<property name="extended1" type="string" length="450" index="spt_app_extended1_ci"/>
+<...
+.
+. Paste
+.
+...>
+
+```
 
 
 ## 3. Configure the Database
