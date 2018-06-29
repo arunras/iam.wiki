@@ -125,6 +125,13 @@ A. The configuration file for the IdentityIQ database
 >>> identityiq/WEB-INF/classes/iiq.properties
 ```
 
-
 ## 4. Import Initialization file in IdentityIQ
+1. Go to path WEB-INF/bin
+```
+>>> ./iiq console -j
+```
+2. Import `init.xml` file using JLine
+> import init.xml
+
+
 ## 5. Deploy and Access IdentityIQ HomePage
