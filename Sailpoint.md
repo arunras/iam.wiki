@@ -1,6 +1,6 @@
 # Install Sailpoint
 ## 1. Start Environment
-1. Create installation directory
+1. Create installation directory `sailpoint`
 ```
 >>> mkdir sailpoint
 ```
@@ -23,7 +23,7 @@
 ```
 6. Make the IdentityIQ CLI
 ```
->>> cd ../sailpoint/identityiq/WEB-INF/bin
+>>> cd identityiq/WEB-INF/bin
 >>> chmod +x iiq
 ```
 
