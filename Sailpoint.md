@@ -114,6 +114,10 @@ mysql> use identityiq
 ```
 mysql> describe spt_identity;
 ```
+8. To close MySQL
+```
+mysql> quite;
+```
 
 
 ## 4. Import Initialization file in IdentityIQ
